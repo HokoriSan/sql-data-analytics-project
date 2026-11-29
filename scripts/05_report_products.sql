@@ -128,7 +128,6 @@ SELECT
     ROUND(CAST(total_sales AS FLOAT) / NULLIF(total_orders, 0), 1) AS avg_order_revenue,
     ROUND(CAST(total_sales AS FLOAT) / NULLIF(lifespan, 0), 1) AS avg_monthly_revenue
 FROM products_aggregation;
-GO
 
 SELECT *
 FROM gold.report_products;
