@@ -66,8 +66,11 @@ sql-data-analytics-project/
 │   └──               # Taruh file CSV di sini
 │
 ├── scripts/
-│   ├── init_database.sql
-│   └── exploratory_data_analysis.sql
+│   ├── 01_init_database.sql
+|   ├── 02_exploratory_data_analytics.sql
+|   ├── 03_eda_sales_analytics.sql
+|   ├── 04_report_customers.sql
+│   └── 05_report_products.sql
 │
 ├── LICENSE
 └── README.md
@@ -78,15 +81,14 @@ sql-data-analytics-project/
 ## Cara Menjalankan
 
 1. Unduh dataset dari sumber masing-masing, lalu simpan di folder `datasets/`.
-2. Buka `init_database.sql` dan **ganti path file CSV** pada setiap `BULK INSERT` sesuai lokasi di komputer kamu.
-3. Jalankan `init_database.sql` untuk membuat database dan memuat data.
-4. Jalankan `exploratory_data_analysis.sql` **blok per blok** untuk melihat hasil tiap analisis.
+2. Buka `01_init_database.sql` dan **ganti path file CSV** pada setiap `BULK INSERT` sesuai lokasi di komputer kamu.
+3. Jalankan `01_init_database.sql` untuk membuat database dan memuat data.
 
 ---
 
 ## ⚠️ Peringatan
 
-- `init_database.sql` akan **menghapus database `DataWarehouseAnalytics` secara permanen** jika sudah ada. Pastikan sudah membuat backup dan terhubung ke SQL Server instance yang benar.
+- `01_init_database.sql` akan **menghapus database `DataWarehouseAnalytics` secara permanen** jika sudah ada. Pastikan sudah membuat backup dan terhubung ke SQL Server instance yang benar.
 - File CSV **tidak disertakan** di repositori ini dan harus diambil dari **sumber datanya masing-masing**. Hasil analisis bisa berbeda jika datamu berbeda.
 - Path pada `BULK INSERT` spesifik untuk satu komputer dan wajib diganti.
 - Script eksplorasi hanya membaca data (`SELECT`) dan tidak mengubah isi database.
